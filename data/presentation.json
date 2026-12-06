@@ -407,6 +407,29 @@
           "url": "https://github.com/GBrooks1970/credit-dashboard-sut/blob/main/DOCS/.design/api-specification.md"
         }
       }
+    },
+    "energy-supplier-portal-automation": {
+      "title": "Energy Supplier Portal Automation",
+      "discipline": "UK renewable energy UI + API + fault resilience",
+      "summary": "A contract-first UK renewable energy portal (.NET 10 API + React UI) tested with plain Playwright and TypeScript across desktop, Pixel 7 and iPhone 14 viewports. Covers meter readings, integer-pence billing, tariff quotes, Solar/FiT photo signature validation, controllable fault injection, seven-state WCAG A/AA checks and a k6 surge script.",
+      "order": 35,
+      "group": "web-ui-e2e",
+      "tags": [
+        "Playwright",
+        ".NET 10",
+        "Resilience",
+        "OpenAPI 3.1",
+        "TypeScript"
+      ],
+      "actions": {
+        "workflow": "ci.yml",
+        "demo": null,
+        "report": null,
+        "documentation": {
+          "label": "OpenAPI 3.1 contract",
+          "url": "https://github.com/GBrooks1970/energy-supplier-portal-automation/blob/main/openapi/energy-portal.v1.yaml"
+        }
+      }
     }
   }
 }

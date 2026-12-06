@@ -63,8 +63,8 @@ class SiteQualityTests(unittest.TestCase):
     def test_current_document_passes_static_quality_contract(self) -> None:
         summary, errors = SITE.audit_document(self.document, ROOT)
         self.assertEqual(errors, [])
-        self.assertEqual(summary.external_urls, 66)
-        self.assertEqual(summary.interactive_elements, 85)
+        self.assertEqual(summary.external_urls, 70)
+        self.assertEqual(summary.interactive_elements, 89)
         self.assertEqual(summary.internal_references, 22)
         self.assertEqual(summary.contrast_pairs, 20)
 
