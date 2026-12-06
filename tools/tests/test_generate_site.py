@@ -41,22 +41,23 @@ class GenerateSiteTests(unittest.TestCase):
         self.assertIn('auth-separation', actual)
 
     def test_renders_current_public_inventory_and_counts(self) -> None:
-        self.assertEqual(self.rendered.count('<article class="card" data-project='), 15)
+        self.assertEqual(self.rendered.count('<article class="card" data-project='), 16)
         self.assertIn('data-project="portfolio-prompts"', self.rendered)
-        self.assertIn("Fifteen showcase projects", self.rendered)
-        self.assertIn("All fifteen showcase project repositories", self.rendered)
+        self.assertIn("Sixteen showcase projects", self.rendered)
+        self.assertIn("All sixteen showcase project repositories", self.rendered)
         self.assertIn("ParaBank Bank Automation", self.rendered)
+        self.assertIn("Energy Supplier Portal Automation", self.rendered)
         self.assertIn("Auth Separation Screenplay POC", self.rendered)
         self.assertIn('<a class="skip-link" href="#projects">', self.rendered)
         self.assertIn('aria-labelledby="projects-heading"', self.rendered)
         self.assertEqual(self.rendered.count('class="capability-group"'), 5)
-        self.assertEqual(self.rendered.count("<h4><a href="), 15)
+        self.assertEqual(self.rendered.count("<h4><a href="), 16)
         self.assertIn('data-capability-group-count="5"', self.rendered)
-        self.assertIn('data-public-evidence-count="18"', self.rendered)
+        self.assertIn('data-public-evidence-count="19"', self.rendered)
         self.assertIn("<dt>Capability areas</dt>\n      <dd>5</dd>", self.rendered)
-        self.assertIn("<dt>Public demos, reports and docs</dt>\n      <dd>18</dd>", self.rendered)
-        self.assertEqual(self.rendered.count(" CI workflow\">"), 14)
-        self.assertEqual(self.rendered.count(" CI status\""), 14)
+        self.assertIn("<dt>Public demos, reports and docs</dt>\n      <dd>19</dd>", self.rendered)
+        self.assertEqual(self.rendered.count(" CI workflow\">"), 15)
+        self.assertEqual(self.rendered.count(" CI status\""), 15)
 
     def test_action_types_are_rendered_with_distinct_classes(self) -> None:
         # Only a genuinely interactive `demo` carries the play cue (the

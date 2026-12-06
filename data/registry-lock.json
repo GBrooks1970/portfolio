@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "source": {
     "repository": "https://github.com/NeoCognitus70/portfolio-prompts",
-    "commit": "60c5dbd1cbf3b026d5bfca4d35266923b90b80c0",
+    "commit": "f7cc88d7c5d0fda0d74e0aecea737b2df60b9a1c",
     "path": "registry.yml"
   },
   "projects": [
@@ -29,6 +29,11 @@
     {
       "project": "credit-dashboard-sut",
       "github": "GBrooks1970/credit-dashboard-sut",
+      "presentation_role": "showcase"
+    },
+    {
+      "project": "energy-supplier-portal-automation",
+      "github": "GBrooks1970/energy-supplier-portal-automation",
       "presentation_role": "showcase"
     },
     {
