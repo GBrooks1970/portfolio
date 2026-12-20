@@ -1,8 +1,8 @@
 # Portfolio Landing — Backlog
 
-**Version:** 45
+**Version:** 46
 **Last updated:** 2026-12-20
-**Status:** ACTIVE — LAND-20 (ParaBank interactive Kanban link) is IN PROGRESS. LAND-19 (Learning Paths snapshot refresh to version 12) is DONE. LAND-18 project data and reviews refresh is DONE.  LAND-17 BFX Kanban link is DONE. LAND-16 Saleor report/card refresh is DONE. LAND-01 through LAND-08 closed; **the LAND-09 public-evidence programme (09A–09D) is COMPLETE**. LAND-10 review publication is DONE. LAND-11 (TradeBlotter card refresh) is DONE. LAND-12 (Learning Paths page) is DONE. LAND-13 (Learning Paths snapshot refresh) is DONE. LAND-14 (versioned, dual-theme Learning Paths page) is DONE. LAND-15 (Learning Paths snapshot refresh to version 11) is DONE.
+**Status:** ACTIVE — LAND-20 (ParaBank interactive Kanban link) is DONE. LAND-19 (Learning Paths snapshot refresh to version 12) is DONE. LAND-18 project data and reviews refresh is DONE.  LAND-17 BFX Kanban link is DONE. LAND-16 Saleor report/card refresh is DONE. LAND-01 through LAND-08 closed; **the LAND-09 public-evidence programme (09A–09D) is COMPLETE**. LAND-10 review publication is DONE. LAND-11 (TradeBlotter card refresh) is DONE. LAND-12 (Learning Paths page) is DONE. LAND-13 (Learning Paths snapshot refresh) is DONE. LAND-14 (versioned, dual-theme Learning Paths page) is DONE. LAND-15 (Learning Paths snapshot refresh to version 11) is DONE.
 **Source evidence:** [`portfolio-page-audit-2026-08-01.md`](portfolio-page-audit-2026-08-01.md)
 
 ## Purpose and authority
@@ -69,7 +69,7 @@ Do not promote a candidate improvement into required work without recording the 
 | LAND-14 | P1 | DONE | LAND-13 | Publish the versioned, dual-theme Learning Paths page |
 | LAND-15 | P2 | DONE | LAND-14 | Refresh the Learning Paths snapshot to version 11 |
 | LAND-19 | P2 | DONE | LAND-15 | Refresh the Learning Paths snapshot to version 12 |
-| LAND-20 | P2 | IN PROGRESS | LAND-17 | Publish the ParaBank interactive Kanban link |
+| LAND-20 | P2 | DONE | LAND-17 | Publish the ParaBank interactive Kanban link |
 
 ### LAND-01 — Restore public inventory and factual accuracy
 
@@ -1134,7 +1134,7 @@ Completion evidence: [PR #85](https://github.com/GBrooks1970/portfolio/pull/85) 
 ## LAND-20 — Publish the ParaBank interactive Kanban link
 
 **Priority:** P2
-**Status:** IN PROGRESS
+**Status:** DONE
 **Authority:** Stage 2 of the owner-approved portfolio
 [P-13 completion plan v1](https://github.com/GBrooks1970/test-automation-portfolio/blob/main/docs/implementation-plans/2026-12-20_p-13-kanban-rollout-completion.md)
 (approved 2026-12-20, 'Approve v1'). The owner asked for this landing PR on 2026-12-20 ('continue stage 2 registry and landing PRs').
@@ -1153,7 +1153,15 @@ Acceptance criteria:
 
 - [x] `generate_site.py --check` passes and the full `verify_portfolio.py` gate passes with external links enabled, including the live board URL.
 - [x] The wrong-evidence-count fixture is still rejected at the new count.
-- [ ] The pull request's quality run passes in CI and the owner merges it.
-- [ ] GitHub Pages deploys the exact merge commit; the live landing page shows the action and it reaches the board.
+- [x] The pull request's quality run passes in CI and the owner merges it.
+- [x] GitHub Pages deploys the exact merge commit; the live landing page shows the action and it reaches the board.
 
 Pre-merge evidence (2026-12-20): `verify_portfolio.py --registry-repository ../portfolio-prompts` passes with external links enabled (80 tests; 16 showcase, 90 named controls, 71 external URLs). The live board returns HTTP 200, is byte-identical to the committed board (23,601 bytes) and renders 12 cards in 6 columns (8 Done, 4 Parked).
+
+LAND-20 completion: [PR #88](https://github.com/GBrooks1970/portfolio/pull/88) merged as `c1a7ae9c34cb237218c1502ee001aa3561356793`
+(2026-12-20T19:57:17Z, owner instruction 'Merge both on green') after its quality run passed
+([run 50672418347](https://github.com/GBrooks1970/portfolio/actions/runs/50672418347)). On the exact merge, [quality](https://github.com/GBrooks1970/portfolio/actions/runs/50672649914)
+and [Pages](https://github.com/GBrooks1970/portfolio/actions/runs/50672648687) passed. The live `index.html` matches the merge commit after line-ending
+normalisation and contains the ParaBank `Interactive Kanban board` demo link; clicking it in a real browser opened the live board
+(`parabank-bank-automation — Implementation Kanban v1`, 12 cards in 6 columns). The card was inspected at the browser pane's narrow width only
+(about 370 px), where it fitted cleanly.
