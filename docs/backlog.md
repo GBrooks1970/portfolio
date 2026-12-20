@@ -1,8 +1,8 @@
 # Portfolio Landing — Backlog
 
-**Version:** 44
-**Last updated:** 2026-11-26
-**Status:** ACTIVE — LAND-19 (Learning Paths snapshot refresh to version 12) is DONE. LAND-18 project data and reviews refresh is DONE.  LAND-17 BFX Kanban link is DONE. LAND-16 Saleor report/card refresh is DONE. LAND-01 through LAND-08 closed; **the LAND-09 public-evidence programme (09A–09D) is COMPLETE**. LAND-10 review publication is DONE. LAND-11 (TradeBlotter card refresh) is DONE. LAND-12 (Learning Paths page) is DONE. LAND-13 (Learning Paths snapshot refresh) is DONE. LAND-14 (versioned, dual-theme Learning Paths page) is DONE. LAND-15 (Learning Paths snapshot refresh to version 11) is DONE.
+**Version:** 45
+**Last updated:** 2026-12-20
+**Status:** ACTIVE — LAND-20 (ParaBank interactive Kanban link) is IN PROGRESS. LAND-19 (Learning Paths snapshot refresh to version 12) is DONE. LAND-18 project data and reviews refresh is DONE.  LAND-17 BFX Kanban link is DONE. LAND-16 Saleor report/card refresh is DONE. LAND-01 through LAND-08 closed; **the LAND-09 public-evidence programme (09A–09D) is COMPLETE**. LAND-10 review publication is DONE. LAND-11 (TradeBlotter card refresh) is DONE. LAND-12 (Learning Paths page) is DONE. LAND-13 (Learning Paths snapshot refresh) is DONE. LAND-14 (versioned, dual-theme Learning Paths page) is DONE. LAND-15 (Learning Paths snapshot refresh to version 11) is DONE.
 **Source evidence:** [`portfolio-page-audit-2026-08-01.md`](portfolio-page-audit-2026-08-01.md)
 
 ## Purpose and authority
@@ -69,6 +69,7 @@ Do not promote a candidate improvement into required work without recording the 
 | LAND-14 | P1 | DONE | LAND-13 | Publish the versioned, dual-theme Learning Paths page |
 | LAND-15 | P2 | DONE | LAND-14 | Refresh the Learning Paths snapshot to version 11 |
 | LAND-19 | P2 | DONE | LAND-15 | Refresh the Learning Paths snapshot to version 12 |
+| LAND-20 | P2 | IN PROGRESS | LAND-17 | Publish the ParaBank interactive Kanban link |
 
 ### LAND-01 — Restore public inventory and factual accuracy
 
@@ -1129,3 +1130,30 @@ Completion evidence: [PR #85](https://github.com/GBrooks1970/portfolio/pull/85) 
 [quality](https://github.com/GBrooks1970/portfolio/actions/runs/45895020051) and
 [Pages](https://github.com/GBrooks1970/portfolio/actions/runs/45895018563) runs passed. The live `learning-paths.html` matches the merged file;
 `index.html` is unchanged. See the [publication closure](implementation-logs/2026-11-26_land-19_publication-closure.md).
+
+## LAND-20 — Publish the ParaBank interactive Kanban link
+
+**Priority:** P2
+**Status:** IN PROGRESS
+**Authority:** Stage 2 of the owner-approved portfolio
+[P-13 completion plan v1](https://github.com/GBrooks1970/test-automation-portfolio/blob/main/docs/implementation-plans/2026-12-20_p-13-kanban-rollout-completion.md)
+(approved 2026-12-20, 'Approve v1'). The owner asked for this landing PR on 2026-12-20 ('continue stage 2 registry and landing PRs').
+That plan is the design of record; no separate landing plan is written.
+
+Add an Interactive Kanban board action to the ParaBank card, pointing at the board ParaBank publishes at
+`https://gbrooks1970.github.io/parabank-bank-automation/kanban/` (delivered in
+[GBrooks1970/parabank-bank-automation#96](https://github.com/GBrooks1970/parabank-bank-automation/pull/96), merge `d298743`).
+It follows the LAND-17 BFX pattern: a `demo` action alongside the existing Serenity report.
+
+Scope: `data/presentation.json` (ParaBank `actions.demo`), the regenerated `index.html`, and the count baselines it moves
+(public evidence 19 to 20, external URLs 70 to 71, interactive elements 89 to 90). The ParaBank test that no report link carries
+the demo play cue now targets the report URL exactly and also asserts the new demo link.
+
+Acceptance criteria:
+
+- [x] `generate_site.py --check` passes and the full `verify_portfolio.py` gate passes with external links enabled, including the live board URL.
+- [x] The wrong-evidence-count fixture is still rejected at the new count.
+- [ ] The pull request's quality run passes in CI and the owner merges it.
+- [ ] GitHub Pages deploys the exact merge commit; the live landing page shows the action and it reaches the board.
+
+Pre-merge evidence (2026-12-20): `verify_portfolio.py --registry-repository ../portfolio-prompts` passes with external links enabled (80 tests; 16 showcase, 90 named controls, 71 external URLs). The live board returns HTTP 200, is byte-identical to the committed board (23,601 bytes) and renders 12 cards in 6 columns (8 Done, 4 Parked).
