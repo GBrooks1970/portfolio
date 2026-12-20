@@ -53,9 +53,9 @@ class GenerateSiteTests(unittest.TestCase):
         self.assertEqual(self.rendered.count('class="capability-group"'), 5)
         self.assertEqual(self.rendered.count("<h4><a href="), 16)
         self.assertIn('data-capability-group-count="5"', self.rendered)
-        self.assertIn('data-public-evidence-count="19"', self.rendered)
+        self.assertIn('data-public-evidence-count="20"', self.rendered)
         self.assertIn("<dt>Capability areas</dt>\n      <dd>5</dd>", self.rendered)
-        self.assertIn("<dt>Public demos, reports and docs</dt>\n      <dd>19</dd>", self.rendered)
+        self.assertIn("<dt>Public demos, reports and docs</dt>\n      <dd>20</dd>", self.rendered)
         self.assertEqual(self.rendered.count(" CI workflow\">"), 15)
         self.assertEqual(self.rendered.count(" CI status\""), 15)
 
@@ -83,7 +83,15 @@ class GenerateSiteTests(unittest.TestCase):
             self.rendered,
         )
         # No report or documentation link is styled as a demo (no false play cue).
-        self.assertNotIn('class="btn demo" href="https://gbrooks1970.github.io/parabank', self.rendered)
+        self.assertNotIn(
+            'class="btn demo" href="https://gbrooks1970.github.io/parabank-bank-automation/"', self.rendered
+        )
+        # ParaBank's interactive Kanban board is a demo (P-13 stage 2).
+        self.assertIn(
+            '<a class="btn demo" href="https://gbrooks1970.github.io/parabank-bank-automation/kanban/">'
+            "Interactive Kanban board</a>",
+            self.rendered,
+        )
 
     def test_renders_consistent_search_and_social_metadata(self) -> None:
         canonical = self.site["canonicalUrl"]
