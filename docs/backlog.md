@@ -1,8 +1,8 @@
 # Portfolio Landing — Backlog
 
-**Version:** 46
-**Last updated:** 2026-12-20
-**Status:** ACTIVE — LAND-20 (ParaBank interactive Kanban link) is DONE. LAND-19 (Learning Paths snapshot refresh to version 12) is DONE. LAND-18 project data and reviews refresh is DONE.  LAND-17 BFX Kanban link is DONE. LAND-16 Saleor report/card refresh is DONE. LAND-01 through LAND-08 closed; **the LAND-09 public-evidence programme (09A–09D) is COMPLETE**. LAND-10 review publication is DONE. LAND-11 (TradeBlotter card refresh) is DONE. LAND-12 (Learning Paths page) is DONE. LAND-13 (Learning Paths snapshot refresh) is DONE. LAND-14 (versioned, dual-theme Learning Paths page) is DONE. LAND-15 (Learning Paths snapshot refresh to version 11) is DONE.
+**Version:** 47
+**Last updated:** 2026-12-21
+**Status:** ACTIVE — LAND-21 (Saleor interactive Kanban link) is IN PROGRESS. LAND-20 (ParaBank interactive Kanban link) is DONE. LAND-19 (Learning Paths snapshot refresh to version 12) is DONE. LAND-18 project data and reviews refresh is DONE.  LAND-17 BFX Kanban link is DONE. LAND-16 Saleor report/card refresh is DONE. LAND-01 through LAND-08 closed; **the LAND-09 public-evidence programme (09A–09D) is COMPLETE**. LAND-10 review publication is DONE. LAND-11 (TradeBlotter card refresh) is DONE. LAND-12 (Learning Paths page) is DONE. LAND-13 (Learning Paths snapshot refresh) is DONE. LAND-14 (versioned, dual-theme Learning Paths page) is DONE. LAND-15 (Learning Paths snapshot refresh to version 11) is DONE.
 **Source evidence:** [`portfolio-page-audit-2026-08-01.md`](portfolio-page-audit-2026-08-01.md)
 
 ## Purpose and authority
@@ -70,6 +70,7 @@ Do not promote a candidate improvement into required work without recording the 
 | LAND-15 | P2 | DONE | LAND-14 | Refresh the Learning Paths snapshot to version 11 |
 | LAND-19 | P2 | DONE | LAND-15 | Refresh the Learning Paths snapshot to version 12 |
 | LAND-20 | P2 | DONE | LAND-17 | Publish the ParaBank interactive Kanban link |
+| LAND-21 | P2 | IN PROGRESS | LAND-20 | Publish the Saleor interactive Kanban link |
 
 ### LAND-01 — Restore public inventory and factual accuracy
 
@@ -1165,3 +1166,17 @@ and [Pages](https://github.com/GBrooks1970/portfolio/actions/runs/50672648687) p
 normalisation and contains the ParaBank `Interactive Kanban board` demo link; clicking it in a real browser opened the live board
 (`parabank-bank-automation — Implementation Kanban v1`, 12 cards in 6 columns). The card was inspected at the browser pane's narrow width only
 (about 370 px), where it fitted cleanly.
+
+## LAND-21 — Publish the Saleor interactive Kanban link
+
+**Priority:** P2
+**Status:** IN PROGRESS
+
+Stage 3 of the [P-13 Kanban rollout plan v3](https://github.com/GBrooks1970/test-automation-portfolio/blob/main/docs/implementation-plans/2026-12-20_p-13-kanban-rollout-completion_v3.md). Add the live board as an Interactive Kanban board action on the Saleor card alongside its existing report and documentation, following LAND-20.
+
+The [Saleor merge](https://github.com/GBrooks1970/saleor-graphql-automation/pull/35) (`695ee530`) passed [main verification and Pages deployment](https://github.com/GBrooks1970/saleor-graphql-automation/actions/runs/50849611561). The [live board](https://gbrooks1970.github.io/saleor-graphql-automation/kanban/) returns HTTP 200 and matches the exact committed board (32,567 bytes).
+
+Acceptance criteria:
+
+- [ ] The generator check and portfolio quality workflow pass for this pull request.
+- [ ] After the owner merges, the portfolio deploys the exact merge and the live card opens the board.

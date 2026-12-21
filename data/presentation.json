@@ -353,7 +353,10 @@
       ],
       "actions": {
         "workflow": "ci.yml",
-        "demo": null,
+        "demo": {
+          "label": "Interactive Kanban board",
+          "url": "https://gbrooks1970.github.io/saleor-graphql-automation/kanban/"
+        },
         "report": {
           "label": "Serenity reports",
           "url": "https://gbrooks1970.github.io/saleor-graphql-automation/"
