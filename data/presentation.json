@@ -381,7 +381,10 @@
       ],
       "actions": {
         "workflow": "ci.yml",
-        "demo": null,
+        "demo": {
+          "label": "Interactive Kanban board",
+          "url": "https://gbrooks1970.github.io/loan-origination-parity/kanban/"
+        },
         "report": {
           "label": "Parity evidence",
           "url": "https://gbrooks1970.github.io/loan-origination-parity/"
@@ -429,7 +432,10 @@
       ],
       "actions": {
         "workflow": "ci.yml",
-        "demo": null,
+        "demo": {
+          "label": "Interactive Kanban board",
+          "url": "https://gbrooks1970.github.io/energy-supplier-portal-automation/"
+        },
         "report": null,
         "documentation": {
           "label": "OpenAPI 3.1 contract",

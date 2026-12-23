@@ -1,8 +1,8 @@
 # Portfolio Landing — Backlog
 
-**Version:** 47
-**Last updated:** 2026-12-21
-**Status:** ACTIVE — LAND-21 (Saleor interactive Kanban link) is IN PROGRESS. LAND-20 (ParaBank interactive Kanban link) is DONE. LAND-19 (Learning Paths snapshot refresh to version 12) is DONE. LAND-18 project data and reviews refresh is DONE.  LAND-17 BFX Kanban link is DONE. LAND-16 Saleor report/card refresh is DONE. LAND-01 through LAND-08 closed; **the LAND-09 public-evidence programme (09A–09D) is COMPLETE**. LAND-10 review publication is DONE. LAND-11 (TradeBlotter card refresh) is DONE. LAND-12 (Learning Paths page) is DONE. LAND-13 (Learning Paths snapshot refresh) is DONE. LAND-14 (versioned, dual-theme Learning Paths page) is DONE. LAND-15 (Learning Paths snapshot refresh to version 11) is DONE.
+**Version:** 48
+**Last updated:** 2026-12-23
+**Status:** ACTIVE — LAND-22 (Loan Origination and Energy Supplier Kanban links) is IN PROGRESS. LAND-21 (Saleor interactive Kanban link) is DONE. LAND-20 (ParaBank interactive Kanban link) is DONE. LAND-19 (Learning Paths snapshot refresh to version 12) is DONE. LAND-18 project data and reviews refresh is DONE.  LAND-17 BFX Kanban link is DONE. LAND-16 Saleor report/card refresh is DONE. LAND-01 through LAND-08 closed; **the LAND-09 public-evidence programme (09A–09D) is COMPLETE**. LAND-10 review publication is DONE. LAND-11 (TradeBlotter card refresh) is DONE. LAND-12 (Learning Paths page) is DONE. LAND-13 (Learning Paths snapshot refresh) is DONE. LAND-14 (versioned, dual-theme Learning Paths page) is DONE. LAND-15 (Learning Paths snapshot refresh to version 11) is DONE.
 **Source evidence:** [`portfolio-page-audit-2026-08-01.md`](portfolio-page-audit-2026-08-01.md)
 
 ## Purpose and authority
@@ -70,7 +70,8 @@ Do not promote a candidate improvement into required work without recording the 
 | LAND-15 | P2 | DONE | LAND-14 | Refresh the Learning Paths snapshot to version 11 |
 | LAND-19 | P2 | DONE | LAND-15 | Refresh the Learning Paths snapshot to version 12 |
 | LAND-20 | P2 | DONE | LAND-17 | Publish the ParaBank interactive Kanban link |
-| LAND-21 | P2 | IN PROGRESS | LAND-20 | Publish the Saleor interactive Kanban link |
+| LAND-21 | P2 | DONE | LAND-20 | Publish the Saleor interactive Kanban link |
+| LAND-22 | P2 | IN PROGRESS | LAND-21 | Publish the Loan Origination and Energy Supplier Kanban links |
 
 ### LAND-01 — Restore public inventory and factual accuracy
 
@@ -1170,7 +1171,7 @@ normalisation and contains the ParaBank `Interactive Kanban board` demo link; cl
 ## LAND-21 — Publish the Saleor interactive Kanban link
 
 **Priority:** P2
-**Status:** IN PROGRESS
+**Status:** DONE
 
 Stage 3 of the [P-13 Kanban rollout plan v3](https://github.com/GBrooks1970/test-automation-portfolio/blob/main/docs/implementation-plans/2026-12-20_p-13-kanban-rollout-completion_v3.md). Add the live board as an Interactive Kanban board action on the Saleor card alongside its existing report and documentation, following LAND-20.
 
@@ -1178,5 +1179,24 @@ The [Saleor merge](https://github.com/GBrooks1970/saleor-graphql-automation/pull
 
 Acceptance criteria:
 
+- [x] The generator check and portfolio quality workflow pass for this pull request.
+- [x] After the owner merges, the portfolio deploys the exact merge and the live card opens the board.
+
+Closure evidence (2026-12-23): merged in [#90](https://github.com/GBrooks1970/portfolio/pull/90) (`ec3c6a6`). Its Portfolio quality and Pages runs passed, and the live landing page carries the Saleor board link.
+
+## LAND-22 — Publish the Loan Origination and Energy Supplier Kanban links
+
+**Priority:** P2
+**Status:** IN PROGRESS
+
+Step 3 of the owner-approved [P-13 stage 4 boards plan v1](https://github.com/GBrooks1970/test-automation-portfolio/blob/main/docs/implementation-plans/2026-12-23_p-13-stage-4-boards.md) (approved 2026-12-23). That plan is the design of record. Add an Interactive Kanban board action to both cards, following LAND-21.
+
+  - Loan Origination: [board](https://gbrooks1970.github.io/loan-origination-parity/kanban/), delivered in [loan-origination-parity#34](https://github.com/GBrooks1970/loan-origination-parity/pull/34) (`0ec20fd`).
+  - Energy Supplier: [board](https://gbrooks1970.github.io/energy-supplier-portal-automation/), delivered in [energy-supplier-portal-automation#9](https://github.com/GBrooks1970/energy-supplier-portal-automation/pull/9) (`37776d5`).
+
+Count baselines moved: public evidence 21 to 23, external URLs 72 to 74, interactive elements 91 to 93.
+
+Acceptance criteria:
+
 - [ ] The generator check and portfolio quality workflow pass for this pull request.
-- [ ] After the owner merges, the portfolio deploys the exact merge and the live card opens the board.
+- [ ] After the owner merges, the portfolio deploys the exact merge and both live cards open their boards.
