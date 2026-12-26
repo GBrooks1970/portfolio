@@ -319,7 +319,7 @@
     "tradeblotter-wpf-screenplay": {
       "title": "TradeBlotter WPF",
       "discipline": "Windows desktop automation",
-      "summary": "A C#/.NET 9 WPF trading blotter automated through a vendor-neutral driver contract with FlaUI.UIA3 and WinAppDriver adapters, a C# Screenplay core and Reqnroll scenarios, gated by Windows-hosted CI. Parked at TB-08B until a licensed Ranorex SDK is available.",
+      "summary": "A C#/.NET 9 WPF trading blotter automated through a vendor-neutral driver contract with FlaUI.UIA3 and Appium WinCore adapters, a C# Screenplay core and Reqnroll scenarios, gated by Windows-hosted CI. Parked at TB-08B until a licensed Ranorex SDK is available.",
       "order": 120,
       "group": "multi-stack-frameworks",
       "tags": [
@@ -330,7 +330,10 @@
       ],
       "actions": {
         "workflow": null,
-        "demo": null,
+        "demo": {
+          "label": "Interactive Kanban board",
+          "url": "https://gbrooks1970.github.io/tradeblotter-wpf-screenplay/"
+        },
         "report": null,
         "documentation": {
           "label": "Windows CI evidence",
