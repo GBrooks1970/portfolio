@@ -53,9 +53,9 @@ class GenerateSiteTests(unittest.TestCase):
         self.assertEqual(self.rendered.count('class="capability-group"'), 5)
         self.assertEqual(self.rendered.count("<h4><a href="), 16)
         self.assertIn('data-capability-group-count="5"', self.rendered)
-        self.assertIn('data-public-evidence-count="24"', self.rendered)
+        self.assertIn('data-public-evidence-count="25"', self.rendered)
         self.assertIn("<dt>Capability areas</dt>\n      <dd>5</dd>", self.rendered)
-        self.assertIn("<dt>Public demos, reports and docs</dt>\n      <dd>24</dd>", self.rendered)
+        self.assertIn("<dt>Public demos, reports and docs</dt>\n      <dd>25</dd>", self.rendered)
         self.assertEqual(self.rendered.count(" CI workflow\">"), 15)
         self.assertEqual(self.rendered.count(" CI status\""), 15)
 
@@ -107,6 +107,12 @@ class GenerateSiteTests(unittest.TestCase):
             '<a class="btn demo" href="https://gbrooks1970.github.io/tradeblotter-wpf-screenplay/">'
             "Interactive Kanban board</a>",
             self.rendered,
+        )
+        # The Sudoku card's demo and report slots are taken, so its board is a documentation link.
+        self.assertRegex(
+            self.rendered,
+            r'<a class="btn[^"]*" href="https://gbrooks1970\.github\.io/gb\.automation\.smoketests\.sudoku\.poc/kanban/">'
+            r"Interactive Kanban board</a>",
         )
         self.assertIn(
             '<a class="btn demo" href="https://gbrooks1970.github.io/saleor-graphql-automation/kanban/">'

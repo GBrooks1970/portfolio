@@ -230,7 +230,10 @@
           "label": "Parity evidence",
           "url": "https://gbrooks1970.github.io/gb.automation.smoketests.sudoku.poc/parity/"
         },
-        "documentation": null
+        "documentation": {
+          "label": "Interactive Kanban board",
+          "url": "https://gbrooks1970.github.io/gb.automation.smoketests.sudoku.poc/kanban/"
+        }
       }
     },
     "portfolio-prompts": {

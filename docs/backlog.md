@@ -1,8 +1,8 @@
 # Portfolio Landing — Backlog
 
-**Version:** 49
+**Version:** 50
 **Last updated:** 2026-12-26
-**Status:** ACTIVE — LAND-23 (TradeBlotter Kanban link) is IN PROGRESS. LAND-22 (Loan Origination and Energy Supplier Kanban links) is DONE. LAND-21 (Saleor interactive Kanban link) is DONE. LAND-20 (ParaBank interactive Kanban link) is DONE. LAND-19 (Learning Paths snapshot refresh to version 12) is DONE. LAND-18 project data and reviews refresh is DONE.  LAND-17 BFX Kanban link is DONE. LAND-16 Saleor report/card refresh is DONE. LAND-01 through LAND-08 closed; **the LAND-09 public-evidence programme (09A–09D) is COMPLETE**. LAND-10 review publication is DONE. LAND-11 (TradeBlotter card refresh) is DONE. LAND-12 (Learning Paths page) is DONE. LAND-13 (Learning Paths snapshot refresh) is DONE. LAND-14 (versioned, dual-theme Learning Paths page) is DONE. LAND-15 (Learning Paths snapshot refresh to version 11) is DONE.
+**Status:** ACTIVE — LAND-24 (Sudoku Kanban link) is IN PROGRESS. LAND-23 (TradeBlotter Kanban link) is DONE. LAND-22 (Loan Origination and Energy Supplier Kanban links) is DONE. LAND-21 (Saleor interactive Kanban link) is DONE. LAND-20 (ParaBank interactive Kanban link) is DONE. LAND-19 (Learning Paths snapshot refresh to version 12) is DONE. LAND-18 project data and reviews refresh is DONE.  LAND-17 BFX Kanban link is DONE. LAND-16 Saleor report/card refresh is DONE. LAND-01 through LAND-08 closed; **the LAND-09 public-evidence programme (09A–09D) is COMPLETE**. LAND-10 review publication is DONE. LAND-11 (TradeBlotter card refresh) is DONE. LAND-12 (Learning Paths page) is DONE. LAND-13 (Learning Paths snapshot refresh) is DONE. LAND-14 (versioned, dual-theme Learning Paths page) is DONE. LAND-15 (Learning Paths snapshot refresh to version 11) is DONE.
 **Source evidence:** [`portfolio-page-audit-2026-08-01.md`](portfolio-page-audit-2026-08-01.md)
 
 ## Purpose and authority
@@ -72,7 +72,8 @@ Do not promote a candidate improvement into required work without recording the 
 | LAND-20 | P2 | DONE | LAND-17 | Publish the ParaBank interactive Kanban link |
 | LAND-21 | P2 | DONE | LAND-20 | Publish the Saleor interactive Kanban link |
 | LAND-22 | P2 | DONE | LAND-21 | Publish the Loan Origination and Energy Supplier Kanban links |
-| LAND-23 | P2 | IN PROGRESS | LAND-22 | Publish the TradeBlotter Kanban link |
+| LAND-23 | P2 | DONE | LAND-22 | Publish the TradeBlotter Kanban link |
+| LAND-24 | P2 | IN PROGRESS | LAND-23 | Publish the Sudoku Kanban link |
 
 ### LAND-01 — Restore public inventory and factual accuracy
 
@@ -1207,7 +1208,7 @@ Closure evidence (2026-12-23): merged in [#91](https://github.com/GBrooks1970/po
 ## LAND-23 — Publish the TradeBlotter Kanban link
 
 **Priority:** P2
-**Status:** IN PROGRESS
+**Status:** DONE
 
 Step 4.3 of the owner-approved [P-13 stage 4 boards plan v1](https://github.com/GBrooks1970/test-automation-portfolio/blob/main/docs/implementation-plans/2026-12-23_p-13-stage-4-boards.md) (approved 2026-12-23). That plan is the design of record. Add an Interactive Kanban board action to the TradeBlotter card, following LAND-22.
 
@@ -1215,6 +1216,25 @@ Step 4.3 of the owner-approved [P-13 stage 4 boards plan v1](https://github.com/
   - The card summary now names the Appium WinCore adapter, which replaced WinAppDriver in [tradeblotter-wpf-screenplay#25](https://github.com/GBrooks1970/tradeblotter-wpf-screenplay/pull/25) (`852f5c1`).
 
 Count baselines moved: public evidence 23 to 24, external URLs 74 to 75, interactive elements 93 to 94.
+
+Acceptance criteria:
+
+- [x] The generator check and portfolio quality workflow pass for this pull request.
+- [x] After the owner merges, the portfolio deploys the exact merge and the live card opens the board.
+
+Closure evidence (2026-12-26): merged in [#92](https://github.com/GBrooks1970/portfolio/pull/92) (`ed6a356`). Its Portfolio quality run (51947137939) and Pages run (51947136440) passed, and the live landing page carries the board link.
+
+## LAND-24 — Publish the Sudoku Kanban link
+
+**Priority:** P2
+**Status:** IN PROGRESS
+
+Step 6 of the owner-approved [P-13 stage 5 boards plan v1](https://github.com/GBrooks1970/test-automation-portfolio/blob/main/docs/implementation-plans/2026-12-26_p-13-stage-5-boards.md) (approved 2026-12-26). That plan is the design of record. Add an Interactive Kanban board action to the Sudoku card, following LAND-23.
+
+  - Sudoku: [board](https://gbrooks1970.github.io/gb.automation.smoketests.sudoku.poc/kanban/), delivered in [gb.automation.smoketests.sudoku.poc#158](https://github.com/GBrooks1970/gb.automation.smoketests.sudoku.poc/pull/158) (`3caea06`).
+  - The card's demo and report actions already link the visualiser and the parity page, so the board uses the documentation action. The two existing links do not change.
+
+Count baselines moved: public evidence 24 to 25, external URLs 75 to 76, interactive elements 94 to 95.
 
 Acceptance criteria:
 
