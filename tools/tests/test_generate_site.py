@@ -53,9 +53,9 @@ class GenerateSiteTests(unittest.TestCase):
         self.assertEqual(self.rendered.count('class="capability-group"'), 5)
         self.assertEqual(self.rendered.count("<h4><a href="), 16)
         self.assertIn('data-capability-group-count="5"', self.rendered)
-        self.assertIn('data-public-evidence-count="23"', self.rendered)
+        self.assertIn('data-public-evidence-count="24"', self.rendered)
         self.assertIn("<dt>Capability areas</dt>\n      <dd>5</dd>", self.rendered)
-        self.assertIn("<dt>Public demos, reports and docs</dt>\n      <dd>23</dd>", self.rendered)
+        self.assertIn("<dt>Public demos, reports and docs</dt>\n      <dd>24</dd>", self.rendered)
         self.assertEqual(self.rendered.count(" CI workflow\">"), 15)
         self.assertEqual(self.rendered.count(" CI status\""), 15)
 
@@ -100,6 +100,11 @@ class GenerateSiteTests(unittest.TestCase):
         )
         self.assertIn(
             '<a class="btn demo" href="https://gbrooks1970.github.io/energy-supplier-portal-automation/">'
+            "Interactive Kanban board</a>",
+            self.rendered,
+        )
+        self.assertIn(
+            '<a class="btn demo" href="https://gbrooks1970.github.io/tradeblotter-wpf-screenplay/">'
             "Interactive Kanban board</a>",
             self.rendered,
         )

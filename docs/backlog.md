@@ -1,8 +1,8 @@
 # Portfolio Landing — Backlog
 
-**Version:** 48
-**Last updated:** 2026-12-23
-**Status:** ACTIVE — LAND-22 (Loan Origination and Energy Supplier Kanban links) is IN PROGRESS. LAND-21 (Saleor interactive Kanban link) is DONE. LAND-20 (ParaBank interactive Kanban link) is DONE. LAND-19 (Learning Paths snapshot refresh to version 12) is DONE. LAND-18 project data and reviews refresh is DONE.  LAND-17 BFX Kanban link is DONE. LAND-16 Saleor report/card refresh is DONE. LAND-01 through LAND-08 closed; **the LAND-09 public-evidence programme (09A–09D) is COMPLETE**. LAND-10 review publication is DONE. LAND-11 (TradeBlotter card refresh) is DONE. LAND-12 (Learning Paths page) is DONE. LAND-13 (Learning Paths snapshot refresh) is DONE. LAND-14 (versioned, dual-theme Learning Paths page) is DONE. LAND-15 (Learning Paths snapshot refresh to version 11) is DONE.
+**Version:** 49
+**Last updated:** 2026-12-26
+**Status:** ACTIVE — LAND-23 (TradeBlotter Kanban link) is IN PROGRESS. LAND-22 (Loan Origination and Energy Supplier Kanban links) is DONE. LAND-21 (Saleor interactive Kanban link) is DONE. LAND-20 (ParaBank interactive Kanban link) is DONE. LAND-19 (Learning Paths snapshot refresh to version 12) is DONE. LAND-18 project data and reviews refresh is DONE.  LAND-17 BFX Kanban link is DONE. LAND-16 Saleor report/card refresh is DONE. LAND-01 through LAND-08 closed; **the LAND-09 public-evidence programme (09A–09D) is COMPLETE**. LAND-10 review publication is DONE. LAND-11 (TradeBlotter card refresh) is DONE. LAND-12 (Learning Paths page) is DONE. LAND-13 (Learning Paths snapshot refresh) is DONE. LAND-14 (versioned, dual-theme Learning Paths page) is DONE. LAND-15 (Learning Paths snapshot refresh to version 11) is DONE.
 **Source evidence:** [`portfolio-page-audit-2026-08-01.md`](portfolio-page-audit-2026-08-01.md)
 
 ## Purpose and authority
@@ -71,7 +71,8 @@ Do not promote a candidate improvement into required work without recording the 
 | LAND-19 | P2 | DONE | LAND-15 | Refresh the Learning Paths snapshot to version 12 |
 | LAND-20 | P2 | DONE | LAND-17 | Publish the ParaBank interactive Kanban link |
 | LAND-21 | P2 | DONE | LAND-20 | Publish the Saleor interactive Kanban link |
-| LAND-22 | P2 | IN PROGRESS | LAND-21 | Publish the Loan Origination and Energy Supplier Kanban links |
+| LAND-22 | P2 | DONE | LAND-21 | Publish the Loan Origination and Energy Supplier Kanban links |
+| LAND-23 | P2 | IN PROGRESS | LAND-22 | Publish the TradeBlotter Kanban link |
 
 ### LAND-01 — Restore public inventory and factual accuracy
 
@@ -1187,7 +1188,7 @@ Closure evidence (2026-12-23): merged in [#90](https://github.com/GBrooks1970/po
 ## LAND-22 — Publish the Loan Origination and Energy Supplier Kanban links
 
 **Priority:** P2
-**Status:** IN PROGRESS
+**Status:** DONE
 
 Step 3 of the owner-approved [P-13 stage 4 boards plan v1](https://github.com/GBrooks1970/test-automation-portfolio/blob/main/docs/implementation-plans/2026-12-23_p-13-stage-4-boards.md) (approved 2026-12-23). That plan is the design of record. Add an Interactive Kanban board action to both cards, following LAND-21.
 
@@ -1198,5 +1199,24 @@ Count baselines moved: public evidence 21 to 23, external URLs 72 to 74, interac
 
 Acceptance criteria:
 
+- [x] The generator check and portfolio quality workflow pass for this pull request.
+- [x] After the owner merges, the portfolio deploys the exact merge and both live cards open their boards.
+
+Closure evidence (2026-12-23): merged in [#91](https://github.com/GBrooks1970/portfolio/pull/91) (`ec6ab2b`). Its Portfolio quality and Pages runs passed, and the live landing page carries both board links.
+
+## LAND-23 — Publish the TradeBlotter Kanban link
+
+**Priority:** P2
+**Status:** IN PROGRESS
+
+Step 4.3 of the owner-approved [P-13 stage 4 boards plan v1](https://github.com/GBrooks1970/test-automation-portfolio/blob/main/docs/implementation-plans/2026-12-23_p-13-stage-4-boards.md) (approved 2026-12-23). That plan is the design of record. Add an Interactive Kanban board action to the TradeBlotter card, following LAND-22.
+
+  - TradeBlotter: [board](https://gbrooks1970.github.io/tradeblotter-wpf-screenplay/), delivered in [tradeblotter-wpf-screenplay#27](https://github.com/GBrooks1970/tradeblotter-wpf-screenplay/pull/27) (`1e0304f`).
+  - The card summary now names the Appium WinCore adapter, which replaced WinAppDriver in [tradeblotter-wpf-screenplay#25](https://github.com/GBrooks1970/tradeblotter-wpf-screenplay/pull/25) (`852f5c1`).
+
+Count baselines moved: public evidence 23 to 24, external URLs 74 to 75, interactive elements 93 to 94.
+
+Acceptance criteria:
+
 - [ ] The generator check and portfolio quality workflow pass for this pull request.
-- [ ] After the owner merges, the portfolio deploys the exact merge and both live cards open their boards.
+- [ ] After the owner merges, the portfolio deploys the exact merge and the live card opens the board.
